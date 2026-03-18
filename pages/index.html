@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Usuarios</title>
+</head>
+<body>
+
+<h1>Registro de Usuario</h1>
+
+<input type="text" id="nombre" placeholder="Nombre">
+<input type="date" id="fecha">
+<input type="email" id="mail" placeholder="Email">
+<input type="password" id="pass" placeholder="Contraseña">
+
+<button onclick="crearUsuario()">Crear</button>
+
+<h2>Lista de usuarios</h2>
+<button onclick="obtenerUsuarios()">Cargar usuarios</button>
+
+<ul id="lista"></ul>
+
+<script>
+const URL = "http://localhost:3000/api/usuario";
+
+async function crearUsuario() {
+  const nombre = document.getElementById("nombre").value;
+  const fecha_nacimiento = document.getElementById("fecha").value;
+  const mail = document.getElementById("mail").value;
+  const pass = document.getElementById("pass").value;
+
+  const res = await fetch(URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({ nombre, fecha_nacimiento, mail, pass })
+  });
+
+  const data = await res.json();
+  console.log(data);
+  alert("Usuario creado");
+
+
+  document.getElementById("nombre").value = "";
+  document.getElementById("fecha").value = "";
+  document.getElementById("mail").value = "";
+  document.getElementById("pass").value = "";
+
+
+}
+
+async function obtenerUsuarios() {
+  const res = await fetch(URL);
+  const data = await res.json();
+
+  const lista = document.getElementById("lista");
+  lista.innerHTML = "";
+
+  data.usuarios.forEach(u => {
+    const li = document.createElement("li");
+    li.textContent = `${u.id} - ${u.nombre} - ${u.mail}`;
+    lista.appendChild(li);
+  });
+}
+</script>
+
+</body>
+</html>

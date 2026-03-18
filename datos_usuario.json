@@ -1,0 +1,60 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez",
+      "fecha_nacimiento": "1990-05-14",
+      "mail": "juan.perez@example.com",
+      "pass": "hashed_password_123"
+    },
+    {
+      "id": 2,
+      "nombre": "María González",
+      "fecha_nacimiento": "1985-11-22",
+      "mail": "maria.gonzalez@example.com",
+      "pass": "hashed_password_456"
+    },
+    {
+      "id": 3,
+      "nombre": "Carlos Ramírez",
+      "fecha_nacimiento": "1998-02-10",
+      "mail": "carlos.ramirez@example.com",
+      "pass": "hashed_password_789"
+    },
+    {
+      "id": 4,
+      "nombre": "Pedro Soto",
+      "fecha_nacimiento": "1995-07-20",
+      "mail": "pedro.soto@example.com",
+      "pass": "123456"
+    },
+    {
+      "id": 5,
+      "nombre": "Luciano",
+      "fecha_nacimiento": "2025-11-05",
+      "mail": "mail@gmail.com",
+      "pass": "pass"
+    },
+    {
+      "id": 6,
+      "nombre": "Ejemplo",
+      "fecha_nacimiento": "2025-01-09",
+      "mail": "ejemplo@gmail.com",
+      "pass": "pass2"
+    },
+    {
+      "id": 7,
+      "nombre": "Wacoldo",
+      "fecha_nacimiento": "2024-12-30",
+      "mail": "waco@gmail.com",
+      "pass": "pass12"
+    },
+    {
+      "id": 8,
+      "nombre": "Diogenes",
+      "fecha_nacimiento": "2009-12-29",
+      "mail": "di@gmail.com",
+      "pass": "pass4"
+    }
+  ]
+}
